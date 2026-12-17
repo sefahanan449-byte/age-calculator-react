@@ -5,7 +5,7 @@ A React app that calculates a person's exact age in years, months and days from 
 ## Live Demo
 
 - Live site: https://your-app-name.vercel.app
-- Repository: https://github.com/YOUR-USERNAME/age-calculator-react
+- Repository: https://github.com/sefahanan-byte/age-calculator-react
 
 ## Features
 
@@ -51,7 +51,7 @@ age-calculator-react/
 
 ### Installation
 
-git clone https://github.com/YOUR-USERNAME/age-calculator-react.git
+git clone https://github.com/sefahanan-byte/age-calculator-react.git
 cd age-calculator-react
 npm install
 npm run dev
